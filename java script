@@ -1,0 +1,7 @@
+const studentName = "Kavya R";
+const department = "Computer Science and Engineering";
+const college = "Bharath University";
+ 
+console.log("Welcome, " + studentName + "!");
+console.log("Department : " + department);
+console.log("College    : " + college);
